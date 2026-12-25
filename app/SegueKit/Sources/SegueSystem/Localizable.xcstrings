@@ -1,0 +1,320 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ can't go in a drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はドロワーに入れられません"
+          }
+        }
+      }
+    },
+    "%@ didn't open a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@がウインドウを開きませんでした"
+          }
+        }
+      }
+    },
+    "%@ is in the %@ drawer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is in the %2$@ drawer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@を%2$@のドロワーに入れました"
+          }
+        }
+      }
+    },
+    "%@ is in the %@ drawer; %@ is back" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is in the %2$@ drawer; %3$@ is back"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@を%2$@のドロワーに入れました。%3$@を戻しました"
+          }
+        }
+      }
+    },
+    "%@ is out of the %@ drawer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is out of the %2$@ drawer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@を%2$@のドロワーから出しました"
+          }
+        }
+      }
+    },
+    "%@'s window in the drawer was closed; press again to open one" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワーにあった%@のウインドウが閉じられました。もう一度押すと新しく開きます"
+          }
+        }
+      }
+    },
+    "%@'s window is on another desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウは別のデスクトップにあります"
+          }
+        }
+      }
+    },
+    "%@'s window is on another desktop; put it in the drawer from there" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウは別のデスクトップにあります。そちらからドロワーに入れてください"
+          }
+        }
+      }
+    },
+    "Brought back %lld windows left off screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面外に残っていた%lld個のウインドウを戻しました"
+          }
+        }
+      }
+    },
+    "Brought back 1 window left off screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面外に残っていたウインドウを1個戻しました"
+          }
+        }
+      }
+    },
+    "Couldn't move %@'s window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウを移動できませんでした"
+          }
+        }
+      }
+    },
+    "Drawers need %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワーには「%@」の許可が必要です"
+          }
+        }
+      }
+    },
+    "No %@ window to bring" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼び出せる%@のウインドウがありません"
+          }
+        }
+      }
+    },
+    "No window in %@ to put in the drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@にはドロワーに入れられるウインドウがありません"
+          }
+        }
+      }
+    },
+    "No window to put in the drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワーに入れるウインドウがありません"
+          }
+        }
+      }
+    },
+    "No window to snap" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップするウインドウがありません"
+          }
+        }
+      }
+    },
+    "No window to snap in %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@にはスナップできるウインドウがありません"
+          }
+        }
+      }
+    },
+    "Opening %@…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を開いています…"
+          }
+        }
+      }
+    },
+    "Snapping needs %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップするには「%@」の許可が必要です"
+          }
+        }
+      }
+    },
+    "The %@ drawer is empty" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のドロワーは空です"
+          }
+        }
+      }
+    },
+    "The app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ"
+          }
+        }
+      }
+    },
+    "Window matching uses app, title and frame (private call unavailable)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウの照合にアプリ・タイトル・位置を使っています（非公開APIが使えません）"
+          }
+        }
+      }
+    },
+    "Windows on other Spaces open their app only (private call unavailable)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のデスクトップのウインドウはアプリを開くだけになります（非公開APIが使えません）"
+          }
+        }
+      }
+    },
+    "Workspace %lld: waiting for %@…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld: waiting for %2$@…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lld：%2$@を待っています…"
+          }
+        }
+      }
+    },
+    "bottom" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下"
+          }
+        }
+      }
+    },
+    "left" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左"
+          }
+        }
+      }
+    },
+    "right" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右"
+          }
+        }
+      }
+    },
+    "the app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ"
+          }
+        }
+      }
+    },
+    "top" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

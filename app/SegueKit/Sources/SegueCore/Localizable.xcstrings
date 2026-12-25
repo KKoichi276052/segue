@@ -1,0 +1,1454 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ closed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は閉じられています"
+          }
+        }
+      }
+    },
+    "%@ in full screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はフルスクリーンのため動かせません"
+          }
+        }
+      }
+    },
+    "%@ is already used by the switcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は切り替え中のほかの操作で使われています"
+          }
+        }
+      }
+    },
+    "%@ on another desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は別のデスクトップにあります"
+          }
+        }
+      }
+    },
+    ", " : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "、"
+          }
+        }
+      }
+    },
+    "; " : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "、"
+          }
+        }
+      }
+    },
+    "Accessibility" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセシビリティ"
+          }
+        }
+      }
+    },
+    "Add It for Me" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動で追加"
+          }
+        }
+      }
+    },
+    "Add Window Previews" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューをオンにする"
+          }
+        }
+      }
+    },
+    "All 9 workspaces are in use. Skip, or delete one in Settings › Workspaces." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースが9個とも使用中です。スキップするか、「設定 › ワークスペース」で1つ削除してください。"
+          }
+        }
+      }
+    },
+    "Already there with its switch on? Relaunch Segue so macOS applies it." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一覧にあってオンになっている場合は、Segueを再起動してください。"
+          }
+        }
+      }
+    },
+    "Already there? Just turn on its switch." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すでに一覧にある場合は、スイッチをオンにしてください。"
+          }
+        }
+      }
+    },
+    "Another app may be using %@. Choose another, or skip." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかのアプリが%@を使っているかもしれません。別のキーを選ぶか、スキップしてください。"
+          }
+        }
+      }
+    },
+    "Apps" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ"
+          }
+        }
+      }
+    },
+    "Back where they were." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の配置に戻りました。"
+          }
+        }
+      }
+    },
+    "Bring it back" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置を戻す"
+          }
+        }
+      }
+    },
+    "Browser Tabs" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウザのタブ"
+          }
+        }
+      }
+    },
+    "Change Keys…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーを変更…"
+          }
+        }
+      }
+    },
+    "Click a window that isn't Segue's, so it's in front, then press %@." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue以外のウインドウをクリックして前面に出してから、%@を押してください。"
+          }
+        }
+      }
+    },
+    "Command your workspace from the keyboard" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーボードでMacを自在に操ろう"
+          }
+        }
+      }
+    },
+    "Control windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウの操作"
+          }
+        }
+      }
+    },
+    "Device Control and Data Access" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デバイスの制御とデータへのアクセス"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        }
+      }
+    },
+    "Drag Segue into the list" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを一覧にドラッグ"
+          }
+        }
+      }
+    },
+    "Drop Segue on the list of apps, or click + under the list." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueをアプリの一覧にドロップするか、一覧の下の + をクリックしてください。"
+          }
+        }
+      }
+    },
+    "End Tour" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツアーを終了"
+          }
+        }
+      }
+    },
+    "Every key can be changed in Settings." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのキーは「設定」で変更できます。"
+          }
+        }
+      }
+    },
+    "Every key can be changed in Settings. The tour is in Settings › General." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのキーは「設定」で変更できます。ツアーは「設定 › 一般」からもう一度始められます。"
+          }
+        }
+      }
+    },
+    "Filled. It ends once the display is full, or with esc." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "埋めました。ディスプレイが埋まるか、escで終わります。"
+          }
+        }
+      }
+    },
+    "Find anything" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリやウインドウを検索"
+          }
+        }
+      }
+    },
+    "Found it. It finds browser tabs too." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見つかりました。ブラウザのタブも探せます。"
+          }
+        }
+      }
+    },
+    "Hold ⌘, tap Tab, let go." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘を押しながらTabを押して、指を離してください。"
+          }
+        }
+      }
+    },
+    "Hold ⌥, Tab to a workspace, let go." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥を押しながらTabでワークスペースを選び、離してください。"
+          }
+        }
+      }
+    },
+    "Hold ⌥, tap Tab to ＋ Save this screen, let go." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥を押しながらTabで「＋今の配置を保存」まで進み、指を離してください。"
+          }
+        }
+      }
+    },
+    "Hold ⌥, tap Tab, let go on ＋ Save this screen." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥を押しながらTabを押し、「＋今の配置を保存」で指を離してください。"
+          }
+        }
+      }
+    },
+    "Keep ⌘ held while you press Tab. With more windows open, Tab moves between them." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘を押したままTabを押してください。ウインドウが複数あれば、Tabで順に選べます。"
+          }
+        }
+      }
+    },
+    "Keep ⌥ held until the cards appear, then let go on ＋ Save this screen. The windows you can see are saved." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カードが出るまで⌥を押したままにして、「＋今の配置を保存」で指を離してください。今見えているウインドウが保存されます。"
+          }
+        }
+      }
+    },
+    "Keep ⌥ held: Tab moves between workspaces. Let go on the one to bring back." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥を押したまま、Tabでワークスペースを移動し、戻したいワークスペースで離してください。"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "後で"
+          }
+        }
+      }
+    },
+    "Lets Segue list your windows, bring the one you pick to the front, and notice when you hold ⌥ and press Tab." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開いているウインドウを一覧にして、選んだウインドウを前面に出すために使います。⌥を押しながらTabを押したことを検知するのにも必要です。"
+          }
+        }
+      }
+    },
+    "Lets Segue show a picture of each window, and the titles of windows on other desktops. Images stay in memory and never leave your Mac. Without it, windows show as their app icon and title." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウの画像と、別のデスクトップにあるウインドウのタイトルを表示するために使います。画像はメモリ上にだけ置かれ、Macの外に送られることはありません。許可しなくても、アプリのアイコンとタイトルで表示されます。"
+          }
+        }
+      }
+    },
+    "Move a window, then hold ⌥, Tab to workspace %lld, let go." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを動かしてから、⌥を押しながらTabでワークスペース%lldを選び、離してください。"
+          }
+        }
+      }
+    },
+    "Moves the front window to %@." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最前面のウインドウを%@に移動します。"
+          }
+        }
+      }
+    },
+    "Needed for every key. Lets Segue switch, move and arrange windows." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウの切り替え・移動・配置に使います。すべてのショートカットに必要です。"
+          }
+        }
+      }
+    },
+    "Needs %@ to switch windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを切り替えるには「%@」の許可が必要です"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次へ"
+          }
+        }
+      }
+    },
+    "No saved workspace yet. Save one with ⌥ Tab, or skip." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだワークスペースがありません。⌥ Tabで保存するか、スキップしてください。"
+          }
+        }
+      }
+    },
+    "No window pictures? Turn them on in Settings › Switcher." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウの画像を表示するには、「設定 › スイッチャー」でオンにしてください。"
+          }
+        }
+      }
+    },
+    "Not Now" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今はしない"
+          }
+        }
+      }
+    },
+    "Nothing opening? Another app may be catching %@. You can choose another key." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開きませんか？ほかのアプリが%@を使っているかもしれません。別のキーを選ぶこともできます。"
+          }
+        }
+      }
+    },
+    "Now turn on Segue's switch" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueのスイッチをオンにしてください"
+          }
+        }
+      }
+    },
+    "Now type a name and press Return." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前を入力して、Returnを押してください。"
+          }
+        }
+      }
+    },
+    "Now type a window or app and press Return." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウかアプリの名前を入力して、Returnを押してください。"
+          }
+        }
+      }
+    },
+    "Off. Pictures of your windows instead of app icons; Segue restarts once." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフです。アプリのアイコンの代わりにウインドウの画像を表示します。Segueが一度再起動します。"
+          }
+        }
+      }
+    },
+    "Off. Turn them on any time from the menu bar." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフです。メニューバーからいつでもオンにできます。"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム設定を開く"
+          }
+        }
+      }
+    },
+    "Open a window first, or skip." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にウインドウを開くか、スキップしてください。"
+          }
+        }
+      }
+    },
+    "Optional. Segue can show a picture of each window, so similar ones are easy to tell apart." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必須ではありませんが、ウインドウの画像を表示すると、似たウインドウも見分けやすくなります。"
+          }
+        }
+      }
+    },
+    "Pictures of your windows in the switchers, kept in memory only." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのサムネイルを表示します。画像はメモリ上にだけ置かれます。"
+          }
+        }
+      }
+    },
+    "Press it, then choose a window for the remaining space." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーを押して、空きスペースに配置するウインドウを選びます。"
+          }
+        }
+      }
+    },
+    "Press it, type a name, then Return." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーを押して名前を入力し、Returnを押してください。"
+          }
+        }
+      }
+    },
+    "Previews need Segue to restart once." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューにはSegueの再起動が一度必要です。"
+          }
+        }
+      }
+    },
+    "Relaunch Segue" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを再起動"
+          }
+        }
+      }
+    },
+    "Restart Segue" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを再起動"
+          }
+        }
+      }
+    },
+    "Same as Mac" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macと同じ"
+          }
+        }
+      }
+    },
+    "Save this screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今の配置を保存"
+          }
+        }
+      }
+    },
+    "Saved as workspace %lld." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldとして保存しました。"
+          }
+        }
+      }
+    },
+    "Saved." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存しました。"
+          }
+        }
+      }
+    },
+    "Screen & System Audio Recording" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面収録とシステムオーディオ録音"
+          }
+        }
+      }
+    },
+    "Screen Recording" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面収録"
+          }
+        }
+      }
+    },
+    "Segue checks for updates once a day. Settings › General turns it off." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueは1日に1回アップデートを確認します。「設定 › 一般」でオフにできます。"
+          }
+        }
+      }
+    },
+    "Segue is ready" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueの準備ができました"
+          }
+        }
+      }
+    },
+    "Segue lost its permission" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueが無効になっています"
+          }
+        }
+      }
+    },
+    "Segue's keys are off while Settings records a new one." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定で新しいキーを入力している間は、Segueのキーは使えません。"
+          }
+        }
+      }
+    },
+    "Segue's permission is off. Open Segue again to turn it back on." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueが無効になっています。Segueをもう一度開いて有効にしてください。"
+          }
+        }
+      }
+    },
+    "Set up Segue" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueのセットアップ"
+          }
+        }
+      }
+    },
+    "Show window previews?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのプレビューを表示しますか？"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ"
+          }
+        }
+      }
+    },
+    "Skipped" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ済み"
+          }
+        }
+      }
+    },
+    "Snap a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウをスナップ"
+          }
+        }
+      }
+    },
+    "Snap and fill" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップして横を埋める"
+          }
+        }
+      }
+    },
+    "Snapped." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップしました。"
+          }
+        }
+      }
+    },
+    "Snapped. Press again for ⅔, then ⅓." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップしました。もう一度押すと⅔、さらに押すと⅓になります。"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステップ%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Step 1 of 2" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステップ1/2"
+          }
+        }
+      }
+    },
+    "Step 2 of 2" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステップ2/2"
+          }
+        }
+      }
+    },
+    "Still bringing back workspace %lld…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldを復元中です…"
+          }
+        }
+      }
+    },
+    "Still bringing back workspace %lld… Choose %lld again after that" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Still bringing back workspace %1$lld… Choose %2$lld again after that"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lldを復元中です… %2$lldは終わってからもう一度選んでください"
+          }
+        }
+      }
+    },
+    "Switch already on?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オンにしても反応しませんか？"
+          }
+        }
+      }
+    },
+    "Switch windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを切り替え"
+          }
+        }
+      }
+    },
+    "That didn't land" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "うまくドロップできませんでした"
+          }
+        }
+      }
+    },
+    "That's it." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "できました。"
+          }
+        }
+      }
+    },
+    "The %@ key is off. Set one in Settings, or skip." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のキーがオフになっています。「設定」で設定するか、スキップしてください。"
+          }
+        }
+      }
+    },
+    "Then choose Quit & Reopen when macOS asks." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOSに確認されたら「終了して再度開く」を選んでください。"
+          }
+        }
+      }
+    },
+    "Try these keys. Window previews are off; turn them on any time from the menu bar." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さっそく試してみましょう。ウインドウのプレビューはオフですが、メニューバーからいつでもオンにできます。"
+          }
+        }
+      }
+    },
+    "Try these keys:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さっそく試してみましょう："
+          }
+        }
+      }
+    },
+    "Try ⌘ Tab to switch windows." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘ Tabでウインドウを切り替えてみましょう。"
+          }
+        }
+      }
+    },
+    "Turn On…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オンにする…"
+          }
+        }
+      }
+    },
+    "Turn Segue back on in %@ to switch windows again." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを切り替えるには、「%@」でSegueをもう一度有効にしてください。"
+          }
+        }
+      }
+    },
+    "Turn on Segue in %@ to get started." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まずは「%@」でSegueを有効にしてください。"
+          }
+        }
+      }
+    },
+    "Turn on Segue in %@, then relaunch Segue so macOS applies it." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」でSegueを有効にしたら、Segueを再起動してください。"
+          }
+        }
+      }
+    },
+    "Turn on Segue's switch, then choose Quit & Reopen." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueをオンにしてから、「終了して再度開く」を選んでください。"
+          }
+        }
+      }
+    },
+    "Type a few letters of a window or app, then press Return. Tab picks another space." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウかアプリの名前を数文字入力して、Returnを押してください。Tabで別の空きを選べます。"
+          }
+        }
+      }
+    },
+    "Type a few letters of an app's name, then press Return. esc closes the launcher." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ名を数文字入力して、Returnを押してください。escでランチャーを閉じます。"
+          }
+        }
+      }
+    },
+    "Type four keys: left, down, up, right" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左・下・上・右の順に4つのキーを入力してください"
+          }
+        }
+      }
+    },
+    "Undo: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り消し: %@"
+          }
+        }
+      }
+    },
+    "Use four different keys" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4つとも別のキーにしてください"
+          }
+        }
+      }
+    },
+    "Waiting for %@…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@の入力を待っています…"
+          }
+        }
+      }
+    },
+    "Waiting for Segue's switch in %@…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」でSegueが有効になるのを待っています…"
+          }
+        }
+      }
+    },
+    "Waiting for Segue's switch…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueが有効になるのを待っています…"
+          }
+        }
+      }
+    },
+    "Waiting for ⌘ Tab…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘ Tabの入力を待っています…"
+          }
+        }
+      }
+    },
+    "Waiting for ⌥ Tab…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥ Tabの入力を待っています…"
+          }
+        }
+      }
+    },
+    "Welcome back. %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "おかえりなさい。%@"
+          }
+        }
+      }
+    },
+    "Welcome back. Pick up where you left off." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "おかえりなさい。続きから始めましょう。"
+          }
+        }
+      }
+    },
+    "While holding ⌘, use the arrow keys or %@." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘を押したまま、矢印キーか %@ で選択を移動できます。"
+          }
+        }
+      }
+    },
+    "While holding ⌘, use the arrow keys to move." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘を押したまま、矢印キーで選択を移動できます。"
+          }
+        }
+      }
+    },
+    "Window previews" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのプレビュー"
+          }
+        }
+      }
+    },
+    "Window previews (optional)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのプレビュー（任意）"
+          }
+        }
+      }
+    },
+    "Window previews are on" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのプレビューをオンにしました"
+          }
+        }
+      }
+    },
+    "Windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウ"
+          }
+        }
+      }
+    },
+    "Workspace %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld: %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lld：%2$@"
+          }
+        }
+      }
+    },
+    "You're set" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備完了"
+          }
+        }
+      }
+    },
+    "a snap key" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップのキー"
+          }
+        }
+      }
+    },
+    "another display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のディスプレイ"
+          }
+        }
+      }
+    },
+    "couldn't place %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を元の配置に戻せませんでした"
+          }
+        }
+      }
+    },
+    "fitted from %@ · S on its card saves this display's layout" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@の配置を合わせて復元しました · カード上でSを押すとこのディスプレイ用に保存します"
+          }
+        }
+      }
+    },
+    "launcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャー"
+          }
+        }
+      }
+    },
+    "macOS may ask for your password or Touch ID." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスワードかTouch IDを求められることがあります。"
+          }
+        }
+      }
+    },
+    "macOS sometimes applies it only after Segue restarts. If it's off, turn it on." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを再起動すると反映されることがあります。スイッチがオフなら、オンにしてください。"
+          }
+        }
+      }
+    },
+    "no window chosen for %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウは選択されていません"
+          }
+        }
+      }
+    },
+    "no window for %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウがありません"
+          }
+        }
+      }
+    },
+    "not brought back" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだ復元していません"
+          }
+        }
+      }
+    },
+    "retry by choosing it with ⌥ Tab" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行：⌥ Tabで選択"
+          }
+        }
+      }
+    },
+    "retry with ⌥ Tab" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行：⌥ Tab"
+          }
+        }
+      }
+    },
+    "retry with ⌥ Tab, then ←" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行：⌥ Tab ←"
+          }
+        }
+      }
+    },
+    "snap" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップ"
+          }
+        }
+      }
+    },
+    "snap assist" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップアシスト"
+          }
+        }
+      }
+    },
+    "the launcher key" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャーのキー"
+          }
+        }
+      }
+    },
+    "the snap key" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップのキー"
+          }
+        }
+      }
+    },
+    "“%@” can't be used: use letters or punctuation" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」は使えません。英字か記号を使ってください"
+          }
+        }
+      }
+    },
+    "“%@” isn't a key Segue understands. Choose another, or skip." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」はSegueで使えるキーではありません。別のキーを選ぶか、スキップしてください。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and feature requests
+    url: https://github.com/KKoichi276052/segue/discussions/categories/ideas
+    about: Suggest a feature or a change. Please check the scope in CONTRIBUTING.md first.
+  - name: Questions and help
+    url: https://github.com/KKoichi276052/segue/discussions/categories/q-a
+    about: Ask how something works, or get help with setup and permissions.
+  - name: Security vulnerability
+    url: https://github.com/KKoichi276052/segue/security/advisories/new
+    about: Report a security problem privately. Please don't open a public issue.

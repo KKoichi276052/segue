@@ -1,0 +1,2836 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ Drag Segue into Applications in Finder instead." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Finderで、Segueを「アプリケーション」フォルダにドラッグしてください。"
+          }
+        }
+      }
+    },
+    "%@ lets you choose the next window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@で次のウインドウを選択"
+          }
+        }
+      }
+    },
+    "%@ can't be closed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は閉じられません"
+          }
+        }
+      }
+    },
+    "%@ can't be minimized" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は最小化できません"
+          }
+        }
+      }
+    },
+    "%@ can't be quit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は終了できません"
+          }
+        }
+      }
+    },
+    "%@ can't be quit, so it can't be restarted" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は終了できないため、再起動できません"
+          }
+        }
+      }
+    },
+    "%@ can't be that small, so it covers part of %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ can't be that small, so it covers part of %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@はこれ以上小さくできないため、%2$@に一部重なっています"
+          }
+        }
+      }
+    },
+    "%@ can't be that small, so it covers part of %@ · ⌘ Z puts it back" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ can't be that small, so it covers part of %2$@ · ⌘ Z puts it back"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@はこれ以上小さくできないため、%2$@に一部重なっています · ⌘ Zで戻す"
+          }
+        }
+      }
+    },
+    "%@ didn't open a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウが開きませんでした"
+          }
+        }
+      }
+    },
+    "%@ didn't quit, so it wasn't restarted" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@が終了しなかったため、再起動しませんでした"
+          }
+        }
+      }
+    },
+    "%@ drawer key" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のドロワーキー"
+          }
+        }
+      }
+    },
+    "%@ has no New Private Window in its menus" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@には「新規プライベートウインドウ」メニューがありません"
+          }
+        }
+      }
+    },
+    "%@ has no New Window in its menus" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@には「新規ウインドウ」メニューがありません"
+          }
+        }
+      }
+    },
+    "%@ has no window on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ has no window on %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$@のドロワーに%1$@のウインドウがありません"
+          }
+        }
+      }
+    },
+    "%@ has no window to move" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@には移動できるウインドウがありません"
+          }
+        }
+      }
+    },
+    "%@ has no window to snap" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@にスナップできるウインドウがありません"
+          }
+        }
+      }
+    },
+    "%@ is already minimized" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はすでに最小化されています"
+          }
+        }
+      }
+    },
+    "%@ is in full screen, so it can't be minimized" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はフルスクリーンのため最小化できません"
+          }
+        }
+      }
+    },
+    "%@ is taken by another app. Choose another in Settings." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はほかのアプリで使われています。「設定」で別のキーを選んでください。"
+          }
+        }
+      }
+    },
+    "%@ isn't a browser, so it has no private window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はブラウザではないため、プライベートウインドウはありません"
+          }
+        }
+      }
+    },
+    "%@ isn't running" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は起動していません"
+          }
+        }
+      }
+    },
+    "%@ opened, but has no New Private Window in its menus" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を開きましたが、「新規プライベートウインドウ」メニューがありません"
+          }
+        }
+      }
+    },
+    "%@ quit but didn't open again" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@は終了しましたが、再び開きませんでした"
+          }
+        }
+      }
+    },
+    "%@ resizes; change both in Settings › Windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はリサイズに使われています。「設定 › ウインドウ」で両方を変更できます"
+          }
+        }
+      }
+    },
+    "%@ taken by another app. In Settings › Windows, change the snap shortcuts or turn off “Choose the next window after snapping”." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はほかのアプリで使われています。「設定 › ウインドウ」でスナップのショートカットを変更するか、「スナップ後に次のウインドウを選択」をオフにしてください。"
+          }
+        }
+      }
+    },
+    "%@ · window %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · window %2$lld of %3$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · ウインドウ%2$lld/%3$lld"
+          }
+        }
+      }
+    },
+    "%@ “%@” isn't a valid hotkey" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ “%2$@” isn't a valid hotkey"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@「%2$@」は有効なホットキーではありません"
+          }
+        }
+      }
+    },
+    "A window of it, or a new one" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今あるウインドウか新しいウインドウ"
+          }
+        }
+      }
+    },
+    "About Segue" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueについて"
+          }
+        }
+      }
+    },
+    "Add a window or app first" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にウインドウかアプリを追加してください"
+          }
+        }
+      }
+    },
+    "All 9 are used: select a workspace and press S to replace it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "9個とも使用中です。ワークスペースを選んでSを押すと置き換えられます"
+          }
+        }
+      }
+    },
+    "All 9 workspaces are used: delete one first (⌥ Tab, then delete twice)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースが9個とも使用中です。先に1つ削除してください（⌥ Tabでdeleteを2回）"
+          }
+        }
+      }
+    },
+    "All 9 workspaces are used: select one and press S to replace it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースが9個とも使用中です。1つ選んでSを押すと置き換えられます"
+          }
+        }
+      }
+    },
+    "Another Segue is open and didn't quit." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかのSegueが開いていて、終了しませんでした。"
+          }
+        }
+      }
+    },
+    "Bottom edge" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下端"
+          }
+        }
+      }
+    },
+    "Bottom-left quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左下1/4"
+          }
+        }
+      }
+    },
+    "Bottom-right quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右下1/4"
+          }
+        }
+      }
+    },
+    "Bring a window to the front first" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にウインドウを最前面にしてください"
+          }
+        }
+      }
+    },
+    "Can't close %@ on another desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のデスクトップにある%@は閉じられません"
+          }
+        }
+      }
+    },
+    "Can't minimize %@ on another desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のデスクトップにある%@は最小化できません"
+          }
+        }
+      }
+    },
+    "Can't snap %@ on another desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のデスクトップにある%@はスナップできません"
+          }
+        }
+      }
+    },
+    "Cards Only" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カードのみ"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認…"
+          }
+        }
+      }
+    },
+    "Choose a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose a window or app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウかアプリを選んでください"
+          }
+        }
+      }
+    },
+    "Choose a window to move" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動するウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose a window to put in the drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワーに入れるウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose a window to snap" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップするウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose at least one modifier for moving or resizing" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動かリサイズに修飾キーを1つ以上選んでください"
+          }
+        }
+      }
+    },
+    "Choose one of its windows to close it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じるには、そのアプリのウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose one of its windows to minimize it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小化するには、そのアプリのウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose the browser's window to quit it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了するには、ブラウザのウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Choose the browser's window to restart it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再起動するには、ブラウザのウインドウを選んでください"
+          }
+        }
+      }
+    },
+    "Close?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じますか？"
+          }
+        }
+      }
+    },
+    "Closed %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を閉じました"
+          }
+        }
+      }
+    },
+    "Continue Tour…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツアーを続ける…"
+          }
+        }
+      }
+    },
+    "Couldn't delete workspace %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldを削除できませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't move %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を移動できませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't move %@ to %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Couldn't move %1$@ to %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@を%2$@に移動できませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't open %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を開けませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't renumber workspace %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldの番号を変更できませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't save workspace %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldを保存できませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't snap %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@をスナップできませんでした"
+          }
+        }
+      }
+    },
+    "Couldn't switch to the tab in %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のタブに切り替えられませんでした"
+          }
+        }
+      }
+    },
+    "Don't ask again" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今後確認しない"
+          }
+        }
+      }
+    },
+    "Drawers" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワー"
+          }
+        }
+      }
+    },
+    "Every open app has a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開いているアプリにはすべてウィンドウがあります"
+          }
+        }
+      }
+    },
+    "Fill the Screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面いっぱいに広げる"
+          }
+        }
+      }
+    },
+    "Fill the screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面いっぱいに広げる"
+          }
+        }
+      }
+    },
+    "Fill this space · %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この場所を埋める · %@"
+          }
+        }
+      }
+    },
+    "Fill this space · %@ · %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Fill this space · %1$@ · %2$lld of %3$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この場所を埋める · %1$@ · %2$lld/%3$lld"
+          }
+        }
+      }
+    },
+    "Finish Setup…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "セットアップを完了…"
+          }
+        }
+      }
+    },
+    "Free %@ first (⌘⌫), then minimize its window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に%@のドロワーを空けて（⌘⌫）から、ウインドウを最小化してください"
+          }
+        }
+      }
+    },
+    "Free %@ first (⌘⌫), then move its window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に%@のドロワーを空けて（⌘⌫）から、ウインドウを移動してください"
+          }
+        }
+      }
+    },
+    "Free %@ first (⌘⌫), then snap its window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に%@のドロワーを空けて（⌘⌫）から、ウインドウをスナップしてください"
+          }
+        }
+      }
+    },
+    "Free %@?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のドロワーを空けますか？"
+          }
+        }
+      }
+    },
+    "Hidden" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非表示"
+          }
+        }
+      }
+    },
+    "Hold mode is off: the event tap couldn't be created" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "押したままの切り替えは使えません（イベントタップを作成できませんでした）"
+          }
+        }
+      }
+    },
+    "Hold ⌘ and press Tab; let go to switch to the selected window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘を押しながらTabを押し、指を離すと選んだウインドウに切り替わります"
+          }
+        }
+      }
+    },
+    "Hold ⌥ and press Tab; let go to bring the selected workspace back" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥を押しながらTabを押し、指を離すと選んだワークスペースに戻ります"
+          }
+        }
+      }
+    },
+    "In %@ drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のドロワー"
+          }
+        }
+      }
+    },
+    "In Drawers" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワー"
+          }
+        }
+      }
+    },
+    "Its app has no window on %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のドロワーにアプリのウインドウがありません"
+          }
+        }
+      }
+    },
+    "Its latest window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新のウインドウ"
+          }
+        }
+      }
+    },
+    "Keeps its place and size as fractions of the display. In the launcher, moves the selected row's window." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスプレイに対する位置と大きさの割合を保ったまま移動します。ランチャーでは選択中の行のウインドウを移動します。"
+          }
+        }
+      }
+    },
+    "Launch at Login" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログイン時に開く"
+          }
+        }
+      }
+    },
+    "Launch at Login needs approval in System Settings › General › Login Items" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ログイン時に開く」には、「システム設定 › 一般 › ログイン項目」での承認が必要です"
+          }
+        }
+      }
+    },
+    "Launcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャー"
+          }
+        }
+      }
+    },
+    "Leave full screen first, then move the window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルスクリーンを解除してから、ウインドウを移動してください"
+          }
+        }
+      }
+    },
+    "Left edge" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左端"
+          }
+        }
+      }
+    },
+    "Left half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左半分"
+          }
+        }
+      }
+    },
+    "Minimized" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小化"
+          }
+        }
+      }
+    },
+    "Minimized %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を最小化しました"
+          }
+        }
+      }
+    },
+    "Move Segue to Applications?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを「アプリケーション」フォルダに移動しますか？"
+          }
+        }
+      }
+    },
+    "Move Windows with %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@でウインドウを移動"
+          }
+        }
+      }
+    },
+    "Move Windows with a Modifier" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "修飾キーでウインドウを移動"
+          }
+        }
+      }
+    },
+    "Move and resize can't use the same modifiers: resizing is off" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動とリサイズに同じ修飾キーは使えないため、リサイズはオフです"
+          }
+        }
+      }
+    },
+    "Move the focused window to another display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最前面のウインドウを別のディスプレイへ移動"
+          }
+        }
+      }
+    },
+    "Move to Applications" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「アプリケーション」に移動"
+          }
+        }
+      }
+    },
+    "Move to Next Display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次のディスプレイへ移動"
+          }
+        }
+      }
+    },
+    "Move to Previous Display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前のディスプレイへ移動"
+          }
+        }
+      }
+    },
+    "MoveModifiers “%@” isn't modifiers, such as ctrl+option" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveModifiers「%@」は修飾キー（ctrl+optionなど）ではありません"
+          }
+        }
+      }
+    },
+    "Moving with a modifier is off: its event tap couldn't be created" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "修飾キーでの移動は使えません（イベントタップを作成できませんでした）"
+          }
+        }
+      }
+    },
+    "New Workspace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいワークスペース"
+          }
+        }
+      }
+    },
+    "New workspace %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいワークスペース%lld"
+          }
+        }
+      }
+    },
+    "New workspace %lld · Add a window or app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいワークスペース%lld · ウインドウかアプリを追加"
+          }
+        }
+      }
+    },
+    "New workspace %lld · Add its first window or app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいワークスペース%lld · 最初のウインドウかアプリを追加"
+          }
+        }
+      }
+    },
+    "Next display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次のディスプレイ"
+          }
+        }
+      }
+    },
+    "No space available · snap the window to one side first" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空きスペースがありません · 先にウインドウを左右どちらかにスナップしてください"
+          }
+        }
+      }
+    },
+    "No window to move" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動できるウインドウがありません"
+          }
+        }
+      }
+    },
+    "No windows on this screen to save" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存するウインドウがありません"
+          }
+        }
+      }
+    },
+    "Not Now" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今はしない"
+          }
+        }
+      }
+    },
+    "Nothing to undo" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り消す操作はありません"
+          }
+        }
+      }
+    },
+    "Open Launcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャーを開く"
+          }
+        }
+      }
+    },
+    "Open Windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開いているウインドウ"
+          }
+        }
+      }
+    },
+    "Open the launcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャーを開く"
+          }
+        }
+      }
+    },
+    "Open the tab first, then move its window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にタブを開いてから、そのウインドウを移動してください"
+          }
+        }
+      }
+    },
+    "Open the tab first, then put its window in the drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にタブを開いてから、そのウインドウをドロワーに入れてください"
+          }
+        }
+      }
+    },
+    "Open the tab first, then snap its window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にタブを開いてから、そのウインドウをスナップしてください"
+          }
+        }
+      }
+    },
+    "Opening %@…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を開いています…"
+          }
+        }
+      }
+    },
+    "Opens a new window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいウインドウを開く"
+          }
+        }
+      }
+    },
+    "Opens when you switch" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り替えると開きます"
+          }
+        }
+      }
+    },
+    "Other desktop" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のデスクトップ"
+          }
+        }
+      }
+    },
+    "Place windows and apps, then save" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウやアプリを配置して保存"
+          }
+        }
+      }
+    },
+    "Placed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置済み"
+          }
+        }
+      }
+    },
+    "Press A to add a window or app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aを押してウインドウかアプリを追加"
+          }
+        }
+      }
+    },
+    "Press again for ⅔, then ⅓" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "続けて押すと⅔、⅓に切り替わります"
+          }
+        }
+      }
+    },
+    "Press return to make a new workspace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "returnで新しいワークスペースを作成します"
+          }
+        }
+      }
+    },
+    "Press return to open Segue Settings" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "returnでSegue設定を開きます"
+          }
+        }
+      }
+    },
+    "Press return to quit the apps with no windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "returnでウィンドウのないアプリを終了します"
+          }
+        }
+      }
+    },
+    "Press return to show the other windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "returnで残りのウインドウを表示します"
+          }
+        }
+      }
+    },
+    "Previous display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前のディスプレイ"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ショートカット"
+          }
+        }
+      }
+    },
+    "Put in Bottom Drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下のドロワーに入れる"
+          }
+        }
+      }
+    },
+    "Put in Left Drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左のドロワーに入れる"
+          }
+        }
+      }
+    },
+    "Put in Right Drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右のドロワーに入れる"
+          }
+        }
+      }
+    },
+    "Put in Top Drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上のドロワーに入れる"
+          }
+        }
+      }
+    },
+    "Puts the window in front in a drawer, then slides it in and out. In the launcher, puts the selected row in." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最前面のウインドウをドロワーに入れて、出し入れします。ランチャーでは選択中の行を入れます。"
+          }
+        }
+      }
+    },
+    "Quit %@?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を終了しますか？"
+          }
+        }
+      }
+    },
+    "Quit %lld apps?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個のアプリを終了しますか？"
+          }
+        }
+      }
+    },
+    "Quit Apps With No Windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウィンドウのないアプリを終了"
+          }
+        }
+      }
+    },
+    "Quitting %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を終了しています"
+          }
+        }
+      }
+    },
+    "Quitting %lld apps" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld個のアプリを終了しています"
+          }
+        }
+      }
+    },
+    "Quitting %lld apps; %@ can't be quit" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Quitting %1$lld apps; %2$@ can't be quit"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld個のアプリを終了しています。%2$@は終了できません"
+          }
+        }
+      }
+    },
+    "Recent Tabs" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近のタブ"
+          }
+        }
+      }
+    },
+    "Release All" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて出す"
+          }
+        }
+      }
+    },
+    "Replace %@ %@?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Replace %1$@ %2$@?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@のドロワーの%2$@を置き換えますか？"
+          }
+        }
+      }
+    },
+    "Resize Windows with %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@でウインドウをリサイズ"
+          }
+        }
+      }
+    },
+    "ResizeModifiers is the same as MoveModifiers, so it's off" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ResizeModifiersがMoveModifiersと同じため、オフになっています"
+          }
+        }
+      }
+    },
+    "ResizeModifiers “%@” isn't modifiers, such as ctrl+option+shift" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ResizeModifiers「%@」は修飾キー（ctrl+option+shiftなど）ではありません"
+          }
+        }
+      }
+    },
+    "Restart %@?" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を再起動しますか？"
+          }
+        }
+      }
+    },
+    "Restarted %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を再起動しました"
+          }
+        }
+      }
+    },
+    "Restarting %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を再起動しています"
+          }
+        }
+      }
+    },
+    "Right edge" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右端"
+          }
+        }
+      }
+    },
+    "Right half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右半分"
+          }
+        }
+      }
+    },
+    "Saved as %lld · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Saved as %1$lld · %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lldに保存しました · %2$@"
+          }
+        }
+      }
+    },
+    "Search windows, apps and browser tabs" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウ、アプリ、ブラウザのタブを検索"
+          }
+        }
+      }
+    },
+    "Search windows, apps and tabs" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウ、アプリ、タブを検索"
+          }
+        }
+      }
+    },
+    "Segue Settings" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue設定"
+          }
+        }
+      }
+    },
+    "Segue can't quit itself" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue自身は終了できません"
+          }
+        }
+      }
+    },
+    "Segue can't restart itself" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue自身は再起動できません"
+          }
+        }
+      }
+    },
+    "Segue couldn't be moved" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueを移動できませんでした"
+          }
+        }
+      }
+    },
+    "Segue has no windows to open" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueで開けるウインドウはありません"
+          }
+        }
+      }
+    },
+    "Segue is running from %@. It'll move itself to Applications and open from there." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueは「%@」から実行されています。「アプリケーション」フォルダに移動して、そこから開き直します。"
+          }
+        }
+      }
+    },
+    "Segue is running from a downloaded copy. It'll copy itself to Applications and open from there." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueはダウンロードしたコピーから実行されています。「アプリケーション」フォルダにコピーして、そこから開き直します。"
+          }
+        }
+      }
+    },
+    "Segue is running from the disk image. It'll copy itself to Applications, open from there and eject the disk image." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segueはディスクイメージから実行されています。「アプリケーション」フォルダにコピーしてそこから開き直し、ディスクイメージを取り出します。"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定…"
+          }
+        }
+      }
+    },
+    "Shortcut" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ショートカット"
+          }
+        }
+      }
+    },
+    "Show Minimized Windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小化したウインドウを表示"
+          }
+        }
+      }
+    },
+    "Snap and Choose the Next Window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップして次のウインドウを選択"
+          }
+        }
+      }
+    },
+    "Snap the focused window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最前面のウインドウをスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Bottom-Left Quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左下1/4にスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Bottom-Right Quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右下1/4にスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Left Half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左半分にスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Right Half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右半分にスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Top-Left Quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左上1/4にスナップ"
+          }
+        }
+      }
+    },
+    "Snap to Top-Right Quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右上1/4にスナップ"
+          }
+        }
+      }
+    },
+    "Suggestions" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "候補"
+          }
+        }
+      }
+    },
+    "Switch Windows (Hold)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを切り替え（押したまま）"
+          }
+        }
+      }
+    },
+    "Switch Workspaces (Hold)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースを切り替え（押したまま）"
+          }
+        }
+      }
+    },
+    "Switch windows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを切り替え"
+          }
+        }
+      }
+    },
+    "Switch workspaces" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースを切り替え"
+          }
+        }
+      }
+    },
+    "Tabs can't be closed from here" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブはここから閉じられません"
+          }
+        }
+      }
+    },
+    "Tabs can't be minimized" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブは最小化できません"
+          }
+        }
+      }
+    },
+    "Tabs from %@ aren't searched yet. Allow access in Segue Settings › Launcher." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のタブはまだ検索できません。「Segue設定 › ランチャー」で許可してください。"
+          }
+        }
+      }
+    },
+    "Take the Tour…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツアーを始める…"
+          }
+        }
+      }
+    },
+    "Taken by another app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかのアプリが使用中"
+          }
+        }
+      }
+    },
+    "Taken by another app: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかのアプリが使用中：%@"
+          }
+        }
+      }
+    },
+    "There's only one display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスプレイが1台しかありません"
+          }
+        }
+      }
+    },
+    "Top edge" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上端"
+          }
+        }
+      }
+    },
+    "Top-left quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左上1/4"
+          }
+        }
+      }
+    },
+    "Top-right quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右上1/4"
+          }
+        }
+      }
+    },
+    "Turn On Window Previews…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウのプレビューをオンにする…"
+          }
+        }
+      }
+    },
+    "Type to find a window, app or browser tab" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力してウインドウ、アプリ、ブラウザのタブを検索"
+          }
+        }
+      }
+    },
+    "Update to Segue %@…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue %@にアップデート…"
+          }
+        }
+      }
+    },
+    "Waiting for %@ to open a window…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のウインドウを待っています…"
+          }
+        }
+      }
+    },
+    "Workspace %lld deleted" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%lldを削除しました"
+          }
+        }
+      }
+    },
+    "Workspace %lld is now %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld is now %2$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lldを%2$lldに変更しました"
+          }
+        }
+      }
+    },
+    "Workspace %lld replaced · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld replaced · %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lldを置き換えました · %2$@"
+          }
+        }
+      }
+    },
+    "Workspace %lld saved for this display · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld saved for this display · %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このディスプレイ用にワークスペース%1$lldを保存しました · %2$@"
+          }
+        }
+      }
+    },
+    "Workspace %lld: which %@ window goes here? It was “%@”" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspace %1$lld: which %2$@ window goes here? It was “%3$@”"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lld：ここに置く%2$@のウインドウは？（保存時は「%3$@」）"
+          }
+        }
+      }
+    },
+    "Workspace Preview" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペースのプレビュー"
+          }
+        }
+      }
+    },
+    "Workspaces %lld and %lld swapped" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Workspaces %1$lld and %2$lld swapped"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワークスペース%1$lldと%2$lldを入れ替えました"
+          }
+        }
+      }
+    },
+    "add" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加"
+          }
+        }
+      }
+    },
+    "again to close it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        }
+      }
+    },
+    "again to delete %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldを削除"
+          }
+        }
+      }
+    },
+    "again to discard this workspace" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "もう一度押すとこのワークスペースを破棄"
+          }
+        }
+      }
+    },
+    "again to free %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を空ける"
+          }
+        }
+      }
+    },
+    "again to free it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空ける"
+          }
+        }
+      }
+    },
+    "again to quit %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を終了"
+          }
+        }
+      }
+    },
+    "again to quit the app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを終了"
+          }
+        }
+      }
+    },
+    "again to quit them" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて終了"
+          }
+        }
+      }
+    },
+    "again to replace it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置き換え"
+          }
+        }
+      }
+    },
+    "again to restart %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を再起動"
+          }
+        }
+      }
+    },
+    "again to restart the app" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを再起動"
+          }
+        }
+      }
+    },
+    "another space" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別の場所"
+          }
+        }
+      }
+    },
+    "any other key keeps it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "back to arranging" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置に戻る"
+          }
+        }
+      }
+    },
+    "bring it" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼び出す"
+          }
+        }
+      }
+    },
+    "cancel" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
+    },
+    "choose" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選ぶ"
+          }
+        }
+      }
+    },
+    "choose another" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかを選ぶ"
+          }
+        }
+      }
+    },
+    "clear" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消去"
+          }
+        }
+      }
+    },
+    "close" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        }
+      }
+    },
+    "compose one" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しく作る"
+          }
+        }
+      }
+    },
+    "done" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        }
+      }
+    },
+    "drawer" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドロワー"
+          }
+        }
+      }
+    },
+    "free %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@を空ける"
+          }
+        }
+      }
+    },
+    "full" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全画面"
+          }
+        }
+      }
+    },
+    "go back" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "戻る"
+          }
+        }
+      }
+    },
+    "halves, again for ⅔ and ⅓" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "半分、もう一度で⅔と⅓"
+          }
+        }
+      }
+    },
+    "leave it out" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置しない"
+          }
+        }
+      }
+    },
+    "minimize" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小化"
+          }
+        }
+      }
+    },
+    "move" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動"
+          }
+        }
+      }
+    },
+    "new window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規ウインドウ"
+          }
+        }
+      }
+    },
+    "next" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次へ"
+          }
+        }
+      }
+    },
+    "open" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開く"
+          }
+        }
+      }
+    },
+    "open a window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウインドウを開く"
+          }
+        }
+      }
+    },
+    "other display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のディスプレイ"
+          }
+        }
+      }
+    },
+    "place" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置"
+          }
+        }
+      }
+    },
+    "place and save as %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置して%lldに保存"
+          }
+        }
+      }
+    },
+    "private window" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライベートウインドウ"
+          }
+        }
+      }
+    },
+    "quarters" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4分の1"
+          }
+        }
+      }
+    },
+    "quit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了"
+          }
+        }
+      }
+    },
+    "quit them" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了"
+          }
+        }
+      }
+    },
+    "release to bring it back" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "離して復元"
+          }
+        }
+      }
+    },
+    "release to close" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "離して閉じる"
+          }
+        }
+      }
+    },
+    "release to restore, resized for this display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "離してこのディスプレイに合わせて復元"
+          }
+        }
+      }
+    },
+    "release to save" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "離して保存"
+          }
+        }
+      }
+    },
+    "Previews: Settings › Switcher" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー：設定 › スイッチャー"
+          }
+        }
+      }
+    },
+    "release to switch" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "離して切り替え"
+          }
+        }
+      }
+    },
+    "remove" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り除く"
+          }
+        }
+      }
+    },
+    "replace it with this screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今の配置で置き換え"
+          }
+        }
+      }
+    },
+    "resize" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ変更"
+          }
+        }
+      }
+    },
+    "restart" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再起動"
+          }
+        }
+      }
+    },
+    "save as %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldに保存"
+          }
+        }
+      }
+    },
+    "save this screen's layout for this display" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このディスプレイ用に今の配置を保存"
+          }
+        }
+      }
+    },
+    "select" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択"
+          }
+        }
+      }
+    },
+    "show" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
+          }
+        }
+      }
+    },
+    "slide in" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引き出す"
+          }
+        }
+      }
+    },
+    "snap" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スナップ"
+          }
+        }
+      }
+    },
+    "switch" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り替え"
+          }
+        }
+      }
+    },
+    "the bottom-left quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の左下1/4"
+          }
+        }
+      }
+    },
+    "the bottom-right quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の右下1/4"
+          }
+        }
+      }
+    },
+    "the left half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の左半分"
+          }
+        }
+      }
+    },
+    "the right half" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の右半分"
+          }
+        }
+      }
+    },
+    "the top-left quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の左上1/4"
+          }
+        }
+      }
+    },
+    "the top-right quarter" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面の右上1/4"
+          }
+        }
+      }
+    },
+    "the whole screen" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面全体"
+          }
+        }
+      }
+    },
+    "undo" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り消す"
+          }
+        }
+      }
+    },
+    "“%@” isn't a valid key" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」は有効なキーではありません"
+          }
+        }
+      }
+    },
+    "⇧ arrows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⇧ 矢印"
+          }
+        }
+      }
+    },
+    "Hold ⇧ while snapping to choose a window for the remaining space. This doesn’t apply to Fill the Screen." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⇧を押しながらスナップすると、空きスペースに配置するウインドウを選べます。「画面いっぱいに広げる」では使えません。"
+          }
+        }
+      }
+    },
+    "⌥ arrows" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥ 矢印"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

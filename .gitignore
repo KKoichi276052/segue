@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift
+build/
+.build/
+DerivedData/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# App (app/project.yml generates the Xcode project)
+app/Segue.xcodeproj/
+app/Local.xcconfig
+
+# Signing secrets: never in the repo, even untracked (docs/RELEASING.md)
+*sparkle-key*
+*.p12
+*.cer
+*.key
+*.pem

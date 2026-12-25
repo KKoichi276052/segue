@@ -1,0 +1,24 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSAppleEventsUsageDescription" : {
+      "comment" : "Shown by macOS when Segue first asks to read a browser's tabs. Keep the English in sync with project.yml.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segue reads your browser tabs so ⌥ Space search can find them, and switches to the tab you choose. Tabs stay on your Mac, in memory only."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥ Spaceの検索でブラウザのタブも探せるように、タブの一覧を読み取り、選んだタブに切り替えます。タブの情報はこのMacのメモリ上にだけ置かれます。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

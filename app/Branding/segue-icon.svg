@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Segue</title>
+  <rect x="3" y="3" width="506" height="506" rx="113" fill="#fcfcfa" stroke="#e4e2dc" stroke-width="6"/>
+  <g transform="translate(8 0)">
+    <path d="M88 150H424M88 256H424M88 362H424M147 96V416M365 96V416" fill="none" stroke="#d9d6ce" stroke-width="4" stroke-dasharray="12 10"/>
+    <path d="M352 150H200a53 53 0 0 0 0 106H312a53 53 0 0 1 0 106H222" fill="none" stroke="#141413" stroke-width="48" stroke-linecap="round"/>
+    <circle cx="150" cy="362" r="42" fill="#12a594" fill-opacity=".22"/>
+    <circle cx="150" cy="362" r="24" fill="#12a594"/>
+  </g>
+</svg>

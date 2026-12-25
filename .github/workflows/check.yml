@@ -1,0 +1,30 @@
+# Runs app/scripts/check.sh on pull requests and on pushes to the main branches.
+# Skipped while the repo is private: macOS minutes count ten times there, and the checks run
+# locally instead. It starts on its own once the repo is public, where they're free.
+# No signing, notarization or keys here: releases are made on the maintainer's Mac.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main, development]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: ${{ !github.event.repository.private }}
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Check
+        run: app/scripts/check.sh

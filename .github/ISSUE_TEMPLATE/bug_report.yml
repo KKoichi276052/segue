@@ -1,0 +1,105 @@
+name: Bug report
+description: Something in Segue doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Window behaviour depends a lot on your setup, so the details below make the difference between a bug that can be fixed and one that can't be reproduced.
+
+        Questions and feature ideas go in [Discussions](https://github.com/KKoichi276052/segue/discussions). Security problems go to [a private report](https://github.com/KKoichi276052/segue/security/advisories/new).
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open two Safari windows on the built-in display
+        2. Hold ⌘ and press Tab twice
+        3. Release ⌘
+        4. The wrong window comes to the front
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once so far
+    validations:
+      required: true
+
+  - type: input
+    id: segue-version
+    attributes:
+      label: Segue version
+      description: "In Segue: Settings › About (Copy copies Segue version, macOS version and Mac model at once). Or in Terminal: `defaults read /Applications/Segue.app/Contents/Info CFBundleShortVersionString`"
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: "Settings › About › Copy, or Apple menu › About This Mac."
+      placeholder: "macOS 27.1"
+    validations:
+      required: true
+
+  - type: input
+    id: mac-model
+    attributes:
+      label: Mac model
+      description: "Settings › About › Copy, or Apple menu › About This Mac."
+      placeholder: "MacBook Pro 14-inch, M4"
+
+  - type: input
+    id: displays
+    attributes:
+      label: Displays
+      description: Built-in only, or which external displays and how they're arranged.
+      placeholder: "Built-in, plus a 27-inch 2560×1440 display to the right"
+
+  - type: checkboxes
+    id: permissions
+    attributes:
+      label: Permissions Segue has
+      description: System Settings › Privacy & Security.
+      options:
+        - label: Device Control and Data Access (Accessibility on macOS 26)
+        - label: Screen & System Audio Recording
+
+  - type: textarea
+    id: other-tools
+    attributes:
+      label: Other tools that handle keys or windows
+      description: Key remappers and window tools can change what Segue sees, for example Karabiner-Elements, kanata, Rectangle, AltTab, Raycast or Stage Manager.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Optional, but often the fastest way to find the cause. Run this in Terminal, reproduce the problem, then press Ctrl-C and paste the output. Check it for anything private first, such as window titles.
+        `/usr/bin/log stream --info --predicate 'subsystem == "io.github.kkoichi276052.segue"'`
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and this hasn't been reported yet.
+          required: true

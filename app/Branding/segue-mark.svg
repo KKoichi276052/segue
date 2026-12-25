@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 312 312" width="312" height="312">
+  <title>Segue</title>
+  <g transform="translate(8 0)">
+    <path d="M352 150H200a53 53 0 0 0 0 106H312a53 53 0 0 1 0 106H222" fill="none" stroke="currentColor" stroke-width="48" stroke-linecap="round"/>
+    <circle cx="150" cy="362" r="42" fill="#12a594" fill-opacity=".22"/>
+    <circle cx="150" cy="362" r="24" fill="#12a594"/>
+  </g>
+</svg>

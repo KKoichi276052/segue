@@ -1,0 +1,72 @@
+# XcodeGen spec for the Segue app.
+# Generate the project with `xcodegen generate` in this directory; Segue.xcodeproj is ignored by git.
+name: Segue
+options:
+  bundleIdPrefix: io.github.kkoichi276052
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Segue.xcconfig
+  Release: Segue.xcconfig
+packages:
+  SegueKit:
+    path: SegueKit
+  # Updates. Pinned exactly: Segue.xcodeproj, and with it
+  # Package.resolved, isn't in git, so a range would pick up an unreviewed updater.
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: "2.10.1"
+targets:
+  Segue:
+    type: application
+    platform: macOS
+    sources:
+      - path: Segue
+    dependencies:
+      - package: SegueKit
+        product: SegueCore
+      - package: SegueKit
+        product: SegueSystem
+      - package: SegueKit
+        product: SegueUI
+      - package: Sparkle
+        product: Sparkle
+    info:
+      path: Segue/Info.plist
+      properties:
+        CFBundleDisplayName: Segue
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "2"
+        LSApplicationCategoryType: public.app-category.productivity
+        LSUIElement: true
+        NSHumanReadableCopyright: © 2026 KKoichi276052. Licensed under the GNU GPL v3.
+        # Updates: the feed, the key its updates are signed with (docs/RELEASING.md),
+        # and checking once a day from the start; Settings › General turns it off.
+        SUFeedURL: https://kkoichi276052.github.io/segue/appcast.xml
+        SUPublicEDKey: PQMgC/DEJciNpqXYQrVJsxdsLQR+BbG45XsrI0/aeks=
+        SUEnableAutomaticChecks: true
+        SUScheduledCheckInterval: 86400
+        NSAppleEventsUsageDescription: Segue reads your browser tabs so ⌥ Space search can find them, and switches to the tab you choose. Tabs stay on your Mac, in memory only.
+    entitlements:
+      path: Segue/Segue.entitlements
+      properties:
+        com.apple.security.automation.apple-events: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.kkoichi276052.segue
+        PRODUCT_NAME: Segue
+        SWIFT_VERSION: "6.0"
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: NO
+        COMBINE_HIDPI_IMAGES: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+schemes:
+  Segue:
+    build:
+      targets:
+        Segue: all
+    run:
+      config: Debug
+    test:
+      config: Debug
