@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Segue</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 25 Dec 2026 18:33:45 +0900</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Segue 0.1.0
+
+The first release.
+
+- Workspaces: save the windows on a display and bring them back with ⌥ Tab, one layout per display
+- Window switcher on ⌘ Tab, with window previews when Screen Recording is on
+- Launcher on ⌥ Space: windows, apps and browser tabs
+- Snapping with ⌃⌘ and H, L, U, I, J, K, snap assist, and the workspace composer
+- Drawers (experimental): park a window just off a screen edge and slide it in when you need it
+- A short tour on first launch
+- Updates: Segue checks once a day and offers each new version here
+]]></description>
+            <enclosure url="https://github.com/KKoichi276052/segue/releases/download/v0.1.0/Segue-0.1.0.dmg" length="7191531" type="application/octet-stream" sparkle:edSignature="CDW5wrc0m3725nBtzb8jORFVjx2z1Af4wveUBs2tjMqO/SIGJOFxVlZHVdDPaeyvnaQtUqjvbw2geZFPMH9DDg=="/>
+        </item>
+    </channel>
+</rss>
