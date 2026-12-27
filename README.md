@@ -6,7 +6,7 @@
 
 <p align="center">macOS 26 or later · <a href="LICENSE">GPL-3.0</a></p>
 
-macOS's ⌘ Tab switches apps, not windows, and unplugging an external display scrambles your layout. Segue puts window switching, snapping, saved layouts per display and a window-and-tab launcher in one app, with no config files.
+Switch windows, find browser tabs, arrange your screen and save layouts — all from the keyboard, in one app.
 
 ## Install
 
@@ -22,14 +22,14 @@ Set it in System Settings › Keyboard › Keyboard Shortcuts… › Modifier Ke
 
 ## Why Segue
 
-- **Keyboard first.** Every trip to the mouse or trackpad breaks your flow, and the fewer you make, the faster you work. Switching windows, snapping them, saving layouts and finding a window or tab all work from the keyboard, and the switchers can be driven from the home row.
-- **Any number of displays.** The same workspaces work on the laptop alone, docked to one display or to several: each keeps a layout for every display, and fits itself to a display it hasn't seen.
+- **Stay on the keyboard.** Switch windows from the home row, snap one to the left, then pick what goes on the right without reaching for the mouse.
+- **One app for the whole task.** The launcher, window switcher and layout tools work together. Find a window in the launcher and snap it into place or send it to another display right from the search results.
 
 ## Features
 
 | Feature | Shortcut | What it does |
 | --- | --- | --- |
-| [Workspaces](#restore-a-workspace) | ⌥ Tab | Restore a saved layout and reopen apps. Each workspace remembers a separate layout for each display. |
+| [Workspaces](#workspaces) | ⌥ Tab | Save and switch between window layouts. Each workspace can have a different layout on each display. |
 | [Window switcher](docs/DEMOS.md#window-switcher) | ⌘ Tab | Switch between individual windows, minimize or close a window, or quit an app. |
 | [Snapping and Snap Assist](#snap-assist) | ⌃⌘ H / L | Snap left or right. Add ⇧ to choose a window for the remaining space. |
 | [Launcher](docs/DEMOS.md#launcher) | ⌥ Space | Search windows, apps and browser tabs. Snap, move or close a window from the results. |
@@ -40,9 +40,13 @@ Set it in System Settings › Keyboard › Keyboard Shortcuts… › Modifier Ke
 
 [All eight demos](docs/DEMOS.md) · [User guide and shortcuts](docs/GUIDE.md)
 
-### Restore a workspace
+### Workspaces
 
-Hold **⌥** and press **Tab** to see your saved layouts. Release **⌥** to restore the selected workspace.
+A workspace saves the arrangement of windows on one screen. Arrange your editor and browser side by side, for example. Hold **⌥**, press **Tab**, select **Save this screen** and release **⌥**.
+
+Next time, hold **⌥** and press **Tab** to choose the workspace. Release **⌥** and Segue opens any apps that aren't running and puts the windows back in place.
+
+To use the workspace on another display, press **D** while still holding **⌥**. Segue fits the layout to the new screen. You can also [save a different layout for each display](docs/GUIDE.md#multiple-displays), giving your editor half the screen on your laptop and two thirds on an external monitor.
 
 [![Use ⌥ Tab to restore Zed and Chrome side by side with the Kyoto itinerary open](docs/demos/workspaces.webp)](docs/demos/workspaces.mp4)
 
