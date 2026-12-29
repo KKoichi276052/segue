@@ -20,10 +20,10 @@ concurrency:
 jobs:
   check:
     if: ${{ !github.event.repository.private }}
-    runs-on: xcode-27
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v7
+      - uses: useblacksmith/checkout@v1
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Check
