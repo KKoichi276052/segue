@@ -106,10 +106,15 @@ if (( dry )); then
   exit 0
 fi
 git -C $work push --quiet origin $feed_branch
-# Pages serves the branch's root; turned on here the first time.
+# Pages serves the branch's root; turned on here the first time. GitHub may turn it on by itself
+# when the branch is pushed, after the first call and before the second, which then gets a 409.
 if ! gh api repos/$feed_repo/pages >/dev/null 2>&1; then
-  gh api -X POST repos/$feed_repo/pages -f "source[branch]=$feed_branch" -f "source[path]=/" >/dev/null
-  print "Turned on GitHub Pages for $feed_repo ($feed_branch)."
+  if err=$(gh api -X POST repos/$feed_repo/pages -f "source[branch]=$feed_branch" -f "source[path]=/" 2>&1 >/dev/null); then
+    print "Turned on GitHub Pages for $feed_repo ($feed_branch)."
+  elif [[ $err != *"(HTTP 409)"* ]]; then
+    print -u2 "Pushed the feed, but couldn't turn on GitHub Pages for $feed_repo: $err"
+    exit 1
+  fi
 fi
 print "Pushed. GitHub Pages serves it in a minute or so; check with:"
 print "  curl -s $feed_url | grep shortVersionString"
